@@ -1,11 +1,12 @@
 # Waterkotte
 
 Affiche une pompe à chaleur Waterkotte dans Gladys par l'interface web locale
-de sa régulation (EcoTouch, ou l'ancienne EasyCon), sans cloud. Non officiel :
-sans lien avec Waterkotte. **Jamais testé avec une vraie pompe à chaleur** :
+de sa régulation (EcoTouch, ou l'ancienne EasyCon), sans cloud. **Jamais testé avec une vraie pompe à chaleur** :
 écrit à partir de l'intégration Home Assistant libre
 [ha-waterkotte](https://github.com/marq24/ha-waterkotte) et testé avec une
 régulation simulée. Merci de signaler ce que vous voyez sur la vôtre.
+
+Waterkotte et son logo sont des marques de WATERKOTTE GmbH. Cette intégration est non officielle, sans lien avec WATERKOTTE GmbH ni approuvée par WATERKOTTE GmbH.
 
 ## Ce que vous obtenez
 

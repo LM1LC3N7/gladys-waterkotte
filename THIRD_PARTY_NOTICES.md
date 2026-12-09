@@ -45,3 +45,7 @@ number tags (I114, I115) and the range of the hot water setpoint (28 to
 at most once per poll or command (never in a loop), "too many users" as a
 pause, a refused password kept and never sent again by itself, a read back
 before any success, bounded answers, and EasyCon read only.
+
+## Trademarks
+
+Waterkotte and its logo are trademarks of WATERKOTTE GmbH. This integration is unofficial and is not affiliated with WATERKOTTE GmbH, nor endorsed or sponsored by it.

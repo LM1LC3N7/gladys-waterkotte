@@ -7,9 +7,11 @@ operation of heating and hot water and the hot water setpoint (capped at
 65 °C by default, 65 °C at most). "Off" is a stop that does not depend on
 the commands option.
 
-Unofficial, not affiliated with Waterkotte. It was **never tested with a real heat pump**: built from [ha-waterkotte](https://github.com/marq24/ha-waterkotte)
+It was **never tested with a real heat pump**: built from [ha-waterkotte](https://github.com/marq24/ha-waterkotte)
 (MIT) and tested against a simulated controller. The web interface is plain
 HTTP: keep the heat pump on a trusted network.
+
+Waterkotte and its logo are trademarks of WATERKOTTE GmbH. This integration is unofficial and is not affiliated with WATERKOTTE GmbH, nor endorsed or sponsored by it.
 
 User guide: [English](docs/en.md) · [Français](docs/fr.md).
 

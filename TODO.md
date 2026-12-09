@@ -170,3 +170,4 @@ up to date at the end of every milestone.
 - **Not checked here**: duplicates (checked when the lot was chosen, see
   `_lots/lot17/proposition.md`), a real heat pump, the store validator with
   image (at publication).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = header image of https://www.waterkotte.eu (www.waterkotte.de redirects there; images/18.44365d4d1963e615e038dea/.../WK_RGB_schwarz80.png, unmodified); no press kit; /de/impressum only has a general copyright clause (reproduction of contents), nothing on logos. Owner read there: WATERKOTTE GmbH.

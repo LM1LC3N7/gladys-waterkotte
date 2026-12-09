@@ -1,11 +1,12 @@
 # Waterkotte
 
 Shows a Waterkotte heat pump in Gladys through the local web interface of its
-controller (EcoTouch, or the older EasyCon), without any cloud. Unofficial:
-not affiliated with Waterkotte. **Never tested with a real heat pump**: it was
+controller (EcoTouch, or the older EasyCon), without any cloud. **Never tested with a real heat pump**: it was
 written from the open source Home Assistant integration
 [ha-waterkotte](https://github.com/marq24/ha-waterkotte) and tested against a
 simulated controller. Please report what you see on yours.
+
+Waterkotte and its logo are trademarks of WATERKOTTE GmbH. This integration is unofficial and is not affiliated with WATERKOTTE GmbH, nor endorsed or sponsored by it.
 
 ## What you get
 
